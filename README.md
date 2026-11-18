@@ -1,6 +1,14 @@
 # Simulador do Banco Central
 
-Jogo de política monetária em uma única página (`index.html`, sem dependências). Abra o arquivo no navegador.
+## Abrir o HTML no navegador
+
+[Baixe o ZIP do repositório](https://github.com/matheusassiso/simulador-banco-central/archive/refs/heads/main.zip), extraia o conteúdo e abra [`index.html`](index.html) no navegador.
+
+O jogo local abre no navegador. Ranking online, login e consulta a séries do BCB dependem de internet e de configuração do serviço correspondente.
+
+O painel acompanha inflação, desemprego, juros, PIB, câmbio e curva de juros. A seção do Copom concentra as decisões, e as seções de mercados, bancos e famílias mostram como os choques chegam à demanda. O simulador registra partidas para comparação e inclui modos de pesquisa e experimentação descritos abaixo.
+
+Jogo de política monetária com interface no navegador e arquivos JavaScript no repositório.
 
 Duas modalidades, alternáveis no topo:
 
